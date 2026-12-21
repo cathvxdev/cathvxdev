@@ -1,16 +1,23 @@
-## Hi there 👋
+# hi, i'm cathvx
 
-<!--
-**cathvxdev/cathvxdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+developer interested in open-source software, automation, and performance optimization.
 
-Here are some ideas to get you started:
+## areas of interest
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- open-source development
+- backend engineering
+- developer tools
+- software performance and reliability
+- software security
+
+## current focus
+
+building practical open-source tools with a focus on simplicity, reliability, and maintainability.
+
+## open source
+
+interested in transparent development, accessible software, and community-driven collaboration.
+
+---
+
+thanks for visiting my profile.
